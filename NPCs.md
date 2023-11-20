@@ -22,7 +22,7 @@ have a good time.
 
 Co-Mingled Fate: Coins and Staves w/the other coffee shop owners.  Trends show him getting pushed out.
 
-## **Gialta**:
+## **Giana Rossi**:
 Rialta's Arch-Rival's daughter. Cut a deal to circumvent the Bernoulli trade with the Crescents somehow. 
 
 **Extravagant**
