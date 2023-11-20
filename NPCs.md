@@ -12,6 +12,7 @@ You exude confidence and composure. This has a tendency to unnerve your opponent
 
 
 ## **Raphael**:
+![](https://static.wikia.nocookie.net/p__/images/c/c8/Tamaki_Suoh.jpg/revision/latest?cb=20180429165646&path-prefix=protagonist)
 Baron of this fair barony. Very Tamaki.
 
 **Flaw**: Hedonistic
