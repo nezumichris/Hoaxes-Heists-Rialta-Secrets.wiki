@@ -5,5 +5,6 @@ Welcome to the Hoaxes-Heists-7th-Sea wiki!
 * [NPCs](https://github.com/nezumichris/Hoaxes-Heists-Rialta-Secrets/wiki/NPCs)
 * Current Scene Setup
 * Logs
-*[Sheet]
+
+* [Sheet]
 
