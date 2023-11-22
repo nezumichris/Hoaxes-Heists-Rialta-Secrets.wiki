@@ -1,10 +1,13 @@
 <table>
-<tr><th>Traits</th><th>Table 1 Heading 2</th></tr>
+<tr><th>Traits</th>
+<th>Character Info</th>
+
+</tr>
 <tr><td>
 
-|Table 1| Middle |
+|Traits| Points|
 |--|--|
-|a| not b|
+|[Brawn](https://github.com/nezumichris/Hoaxes-Heists-7th-Sea-Main/wiki/Traits)| not b|
 
 </td><td>
 
