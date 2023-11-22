@@ -7,7 +7,7 @@
 
 |Traits| Points|
 |--|--|
-|[Brawn](https://github.com/nezumichris/Hoaxes-Heists-7th-Sea-Main/wiki/Traits)| not b|
+|[Brawn](https://github.com/nezumichris/Hoaxes-Heists-7th-Sea-Main/wiki/Traits)| 2|
 
 </td><td>
 
