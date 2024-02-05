@@ -9,7 +9,7 @@ You firmly believe that you are better than anyone else. Your ideas are the best
 ### Careless
 For some reason, Heroes always seem to escape your clutches. You don’t understand how that’s possible. After all, you throw them into your easily escapable deathtraps before leaving them alone with your bumbling guards while you wander away for no apparent reason. The players may activate your Flaw in order to succeed automatically at a Simple Check during an escape from one of your traps or prisons.
 
-#### Cowardly
+### Cowardly
 You have a strong sense of self-preservation. You often hesitate to put yourself at risk, even if there’s a good reason to do so. Whenever you’re about to do something dangerous, such as swing across a spiked pit on a fraying rope, the players can activate your Flaw in order to talk you out of
 putting yourself in danger.
 
