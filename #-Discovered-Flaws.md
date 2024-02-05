@@ -12,5 +12,5 @@ offered a hefty bribe, or catching wind of some fabulous treasure, the players c
 
 # Discovered Wiles
 
-**Commanding** 
+## Commanding
 You exude confidence and composure. This has a tendency to unnerve your opponents, since they feel that you must know something they don’t. You may activate your Wile to gain a Fear Rating of 1 for one Scene.
